@@ -1,0 +1,8 @@
+[package]
+name = "trepis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+trellis.workspace = true
+serde = { version = "1", features = ["derive"] }
